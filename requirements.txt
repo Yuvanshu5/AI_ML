@@ -1,0 +1,10 @@
+ipykernel
+pandas
+bs4
+flask
+requests
+numpy
+streamlit
+scikit-learn
+matplotlib
+seaborn

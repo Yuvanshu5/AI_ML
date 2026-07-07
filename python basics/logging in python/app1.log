@@ -1,0 +1,5 @@
+2026-01-29 19:44:14 ArithmethicApp - DEBUG - Adding 5 and 3
+2026-01-29 19:44:14 ArithmethicApp - DEBUG - Subtracting 4 from 10
+2026-01-29 19:44:14 ArithmethicApp - DEBUG - Multiplying 2 and 6
+2026-01-29 19:44:14 ArithmethicApp - DEBUG - Dividing 8 by 0
+2026-01-29 19:44:14 ArithmethicApp - ERROR - Division by zero attempted
